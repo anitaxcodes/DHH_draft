@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dream Himalaya Design Concept</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  /* Layout: one long concept sheet, three labelled showcases (packages, happy guests + reviews, hover set) */
+  --navy:#17285E; --navy-deep:#0E1B45; --orange:#F59A1B; --orange-deep:#A85400; --orange-soft:#FDEFD8;
+  --ink:#16213F; --muted:#56607A; --line:#E1E6EF; --mist:#F3F6FB; --paper:#FFFFFF; --on-dark:#D3DCEF;
+  --green:#1E8A5A; --red:#B8352A; --star:#F2A900;
+  --display:"Poppins","Helvetica Neue",Arial,sans-serif; --body:"Poppins","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.22,.8,.3,1); --r:16px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%} button{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0} h1,h2{text-wrap:balance}
+.wrap{max-width:1220px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.i{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.i.fill{fill:currentColor;stroke:none}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+/* concept notice */
+.notice{background:var(--orange-soft);color:var(--orange-deep);font-size:13px;font-weight:500}
+.notice .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:9px}
+.notice a{text-decoration:underline}
+
+/* header with underline-grow nav */
+header.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:31;background:var(--paper)}
+header.top .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+header.top img{height:56px;width:auto}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{position:relative;font-weight:500;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+nav.main a:hover::after,nav.main a:focus-visible::after{transform:scaleX(1);transform-origin:left}
+nav.main a:hover{color:var(--orange-deep)}
+
+/* sweep button */
+.btn-sweep{position:relative;display:inline-flex;align-items:center;gap:8px;overflow:hidden;isolation:isolate;padding:12px 24px;border-radius:999px;font-weight:600;border:2px solid var(--orange);color:var(--navy-deep);background:var(--orange);transition:color .35s var(--ease)}
+.btn-sweep::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--navy);transform:translateX(-101%);transition:transform .4s var(--ease)}
+.btn-sweep:hover{color:#fff} .btn-sweep:hover::before{transform:none}
+.btn-sweep .i{transition:transform .35s var(--ease)} .btn-sweep:hover .i{transform:translateX(4px)}
+.btn-sweep.sm{padding:7px 16px;font-size:13px}
+.btn-line{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;border:2px solid currentColor;transition:background .3s,color .3s}
+.btn-line:hover{background:#fff;color:var(--navy)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--navy-deep)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .wrap{position:relative;padding-block:96px 110px}
+.hero .lab{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#FFD9A0;margin-bottom:14px}
+.hero h1{font-family:var(--display);font-size:clamp(32px,5vw,54px);line-height:1.1;max-width:720px;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{max-width:540px;margin:16px 0 28px;color:#E6ECF8;font-size:17px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+
+/* section framing */
+section.blk{padding-block:84px}
+.mist{background:var(--mist)}
+.from{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:#fff;border:1px dashed var(--navy);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.kick{display:block;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-deep);margin-bottom:6px}
+.h2{font-family:var(--display);font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:var(--navy);font-weight:700}
+.sub{color:var(--muted);max-width:600px;margin-top:8px}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-weight:500;cursor:pointer;transition:all .25s}
+.tab:hover{border-color:var(--navy)}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* package cards (Green Valley style info, DNTT style hover) */
+.pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.pkg{background:#fff;border-radius:var(--r);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.pkg:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(14,27,69,.16)}
+.pkg-media{position:relative;aspect-ratio:4/3;overflow:hidden;max-width:100%}
+.pkg-media img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.pkg:hover .pkg-media img{transform:scale(1.1) rotate(.6deg)}
+.ribbon{position:absolute;top:14px;left:0;background:var(--orange);color:var(--navy-deep);font-size:12px;font-weight:600;padding:5px 14px 5px 12px;border-radius:0 999px 999px 0;transition:padding .35s var(--ease)}
+.pkg:hover .ribbon{padding-left:20px}
+.wish{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:none;background:rgba(255,255,255,.94);color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:transform .3s var(--ease),background .3s,color .3s}
+.wish:hover{transform:scale(1.15);color:var(--red)}
+.wish.on{background:var(--red);color:#fff}
+.wish.on .i{fill:currentColor}
+.pkg-reveal{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:40px 18px 14px;color:#fff;font-size:13px;background:linear-gradient(180deg,transparent,rgba(10,20,52,.88));transform:translateY(100%);transition:transform .45s var(--ease)}
+.pkg-reveal span{display:inline-flex;gap:6px;align-items:center}
+.pkg-reveal .go{margin-left:auto;font-weight:600;color:#FFD9A0}
+.pkg:hover .pkg-reveal,.pkg:focus-within .pkg-reveal{transform:none}
+.pkg-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pkg-meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
+.pkg-meta span:first-child{display:inline-flex;gap:6px;align-items:center}
+.grade{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#E6EEFA;color:var(--navy)}
+.grade.easy{background:#E2F3E9;color:var(--green)} .grade.hard{background:#FAE6E3;color:var(--red)}
+.pkg h3{font-size:18px;line-height:1.35;color:var(--navy);font-weight:600}
+.pkg h3 a{background:linear-gradient(var(--orange),var(--orange)) 0 100%/0 2px no-repeat;transition:background-size .4s var(--ease)}
+.pkg:hover h3 a{background-size:100% 2px}
+.pkg-rate{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.stars{display:inline-flex;gap:1px;color:var(--star)} .stars .i{width:14px;height:14px}
+.pkg-foot{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:flex-end}
+.price small{display:block;font-size:12px;color:var(--muted)} .price s{font-size:13px;color:var(--muted);margin-right:6px}
+.price strong{font-size:21px;color:var(--navy);font-variant-numeric:tabular-nums}
+.pkg[hidden]{display:none}
+
+/* happy guests (Nebuti style) */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:46px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;gap:14px;align-items:center;transition:transform .35s var(--ease),border-color .35s}
+.stat:hover{transform:translateY(-4px);border-color:var(--orange)}
+.stat .ic{width:52px;height:52px;border-radius:14px;background:var(--orange-soft);color:var(--orange-deep);display:grid;place-items:center;flex:none;transition:transform .5s var(--ease)}
+.stat:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.stat .ic .i{width:24px;height:24px}
+.stat strong{display:block;font-size:28px;line-height:1.1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{font-size:13.5px;color:var(--muted)}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:12px;margin-bottom:56px}
+.wall figure{margin:0;position:relative;overflow:hidden;border-radius:14px}
+.wall{grid-auto-flow:dense}
+.wall figure:nth-child(1),.wall figure:nth-child(4){grid-row:span 2}
+.wall figure:nth-child(6),.wall figure:nth-child(8){grid-column:span 2}
+.wall img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),filter .5s}
+.wall figure:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.wall figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.95);color:var(--navy);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;transform:translateY(calc(100% + 14px));transition:transform .45s var(--ease)}
+.wall figure:hover figcaption{transform:none}
+
+.revhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.gbadge{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px}
+.gbadge .g,.rev .g{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--navy)}
+.gbadge strong{display:block;color:var(--navy);font-size:20px;line-height:1.1}
+.gbadge span{font-size:12.5px;color:var(--muted)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;transition:all .3s var(--ease)}
+.arrows button:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin;min-width:0}
+.rev{scroll-snap-align:start;flex:0 0 calc((100% - 40px)/3);min-width:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:12px;position:relative;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s}
+.rev:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(14,27,69,.12);border-color:var(--orange)}
+.rev-top{display:flex;justify-content:space-between;align-items:center}
+.rev .g{width:26px;height:26px;font-size:12px}
+.rev .q{width:34px;height:34px;color:var(--orange);stroke-width:1.6}
+.rev p{color:var(--muted);font-size:14.5px}
+.rev-trip{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;font-weight:600;color:var(--orange-deep)}
+.rev-who{display:flex;gap:12px;align-items:center;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.av{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:600;transition:transform .4s var(--ease)}
+.rev:hover .av{transform:scale(1.1)}
+.rev-who strong{display:block;font-size:14px;color:var(--navy)} .rev-who span{font-size:12.5px;color:var(--muted)}
+
+/* hover set */
+.hset{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tile{position:relative;aspect-ratio:3/4;border-radius:var(--r);overflow:hidden;color:#fff;max-width:100%}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,52,0) 35%,rgba(10,20,52,.9));transition:opacity .4s}
+.tile .t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:20px;transform:translateY(42px);transition:transform .45s var(--ease)}
+.tile strong{display:block;font-size:19px}
+.tile .more{display:block;font-size:13.5px;color:#FFD9A0;opacity:0;margin-top:8px;transition:opacity .4s .05s}
+.tile:hover img{transform:scale(1.1)} .tile:hover .t{transform:none} .tile:hover .more{opacity:1}
+.tile .count{position:absolute;top:14px;right:14px;z-index:1;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:999px;font-size:12px;padding:4px 10px;transition:background .3s}
+.tile:hover .count{background:var(--orange);border-color:var(--orange);color:var(--navy-deep)}
+.legend{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.legend div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:13.5px;color:var(--muted)}
+.legend b{display:block;color:var(--navy);font-size:14px;margin-bottom:2px}
+
+/* closing */
+.close{background:var(--navy);color:#fff}
+.close .wrap{padding-block:70px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.close h2{font-size:clamp(24px,3vw,32px);max-width:600px}
+.close p{color:var(--on-dark);margin-top:6px}
+.close .acts{display:flex;gap:12px;flex-wrap:wrap}
+footer.f{background:var(--navy-deep);color:var(--on-dark);font-size:13px}
+footer.f .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:1000px){
+  nav.main{display:none}
+  .pkgs,.hset{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}
+  .wall figure:nth-child(n){grid-column:auto;grid-row:auto}
+  .rev{flex-basis:calc((100% - 20px)/2)}
+  .legend{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  section.blk{padding-block:58px}
+  .pkgs,.hset,.stats{grid-template-columns:minmax(0,1fr)}
+  .rev{flex-basis:88%}
+  header.top img{height:46px}
+  .pkg-reveal,.tile .t{transform:none} .tile .more{opacity:1}
+}
+@media (hover:none){.pkg-reveal,.tile .t{transform:none}.tile .more{opacity:1}.wall figcaption{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="notice"><div class="wrap"><span>Design concept for Dream Himalaya Holidays. Prices, ratings, numbers and reviews are samples.</span><a href="../index.html">Back to the main draft</a></div></div>
+<header class="top"><div class="wrap">
+  <a href="../index.html"><img src="../images/WhatsApp_Image_2026-12-01_at_2.17.43_PM_1.jpeg" alt="Dream Himalaya Holidays"></a>
+  <nav class="main" aria-label="Concept sections"><a href="#packages">Packages</a><a href="#guests">Happy Guests</a><a href="#reviews">Reviews</a><a href="#hover">Hover Styles</a></nav>
+  <a class="btn-sweep sm" href="#close">Plan Your Trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></header>
+<main>
+<section class="hero"><img class="bg" src="../images/sebastian-pena-lambarri-Wj9ELwGXa6c-unsplash.jpg" alt=""><div class="wrap">
+  <span class="lab">Treks, tours and safaris from Kathmandu</span>
+  <h1>Your Himalayan holiday, <em>planned by locals</em></h1>
+  <p>This page shows three design ideas together: the trip package layout, the happy guests and reviews section, and the hover effects. Move your mouse over the cards to see them.</p>
+  <div class="acts"><a class="btn-sweep" href="#packages">See the packages <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn-line" href="#guests">Happy guests</a></div>
+</div></section>
+
+<section class="blk mist" id="packages"><div class="wrap">
+  <span class="from">Idea 1 &middot; Package showcase, inspired by Green Valley</span>
+  <div class="head"><div><span class="kick">Travellers' favourites</span><h2 class="h2">Popular Trips in Nepal</h2><p class="sub">Every card shows the days, grade, rating and starting price at a glance, so visitors can compare trips without opening each one.</p></div>
+    <div class="tabs" role="tablist" aria-label="Trip type">
+      <button class="tab" role="tab" aria-selected="true" data-cat="all" type="button">All trips</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="trek" type="button">Trekking</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="tour" type="button">Tours</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="adv" type="button">Adventure and Safari</button>
+    </div></div>
+  <div class="pkgs"><article class="pkg" data-cat="trek">
+  <div class="pkg-media">
+    <img src="../images/crop-everest-peaks.jpg" alt="Snow peaks of the Everest region" loading="lazy">
+    <span class="ribbon">Best seller</span>
+    <button class="wish" type="button" aria-label="Save Everest Base Camp Trek"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 5,364 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>14 Days</span><span class="grade hard">Challenging</span></div>
+    <h3><a href="#">Everest Base Camp Trek</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><s>US$1,390</s><strong>US$1,250</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="trek">
+  <div class="pkg-media">
+    <img src="../images/sebastian-pena-lambarri-Wj9ELwGXa6c-unsplash.jpg" alt="A trail stupa below Himalayan peaks" loading="lazy">
+    <span class="ribbon">Most loved</span>
+    <button class="wish" type="button" aria-label="Save Annapurna Base Camp Trek"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 4,130 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>12 Days</span><span class="grade ">Moderate</span></div>
+    <h3><a href="#">Annapurna Base Camp Trek</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><s>US$990</s><strong>US$890</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="trek">
+  <div class="pkg-media">
+    <img src="../images/crop-trail-stupa.jpg" alt="Trekkers beside a stupa with prayer flags" loading="lazy">
+    <span class="ribbon">Close to Kathmandu</span>
+    <button class="wish" type="button" aria-label="Save Langtang Valley Trek"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 4,984 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9 Days</span><span class="grade ">Moderate</span></div>
+    <h3><a href="#">Langtang Valley Trek</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$650</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="trek">
+  <div class="pkg-media">
+    <img src="../images/crop-lake-hills.jpg" alt="Green hills above Phewa Lake" loading="lazy">
+    <span class="ribbon">Short and easy</span>
+    <button class="wish" type="button" aria-label="Save Ghorepani Poon Hill Trek"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 3,210 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 Days</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Ghorepani Poon Hill Trek</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$420</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="tour">
+  <div class="pkg-media">
+    <img src="../images/daniel-castillo-DFC1w-vcnfg-unsplash.jpg" alt="A white stupa with prayer flags" loading="lazy">
+    <span class="ribbon">Daily departure</span>
+    <button class="wish" type="button" aria-label="Save Kathmandu Valley Heritage Tour"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 1,400 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 Days</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Kathmandu Valley Heritage Tour</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$480</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="tour">
+  <div class="pkg-media">
+    <img src="../images/crop-stupa-eyes.jpg" alt="Painted eyes of a Kathmandu stupa" loading="lazy">
+    <span class="ribbon">Best seller</span>
+    <button class="wish" type="button" aria-label="Save Nepal Highlights Tour"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 1,600 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9 Days</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Nepal Highlights Tour</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><s>US$1,090</s><strong>US$990</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="tour">
+  <div class="pkg-media">
+    <img src="../images/meera-pankhania-7cENZhgyf7c-unsplash.jpg" alt="Rowboats on Phewa Lake" loading="lazy">
+    <span class="ribbon">Family pick</span>
+    <button class="wish" type="button" aria-label="Save Pokhara and Phewa Lake Tour"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 1,600 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 Days</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Pokhara and Phewa Lake Tour</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$390</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="adv">
+  <div class="pkg-media">
+    <img src="../images/crop-lake-hills.jpg" alt="Forested lowland hills" loading="lazy">
+    <span class="ribbon">Wildlife</span>
+    <button class="wish" type="button" aria-label="Save Chitwan Jungle Safari"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 150 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 Days</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Chitwan Jungle Safari</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$320</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article><article class="pkg" data-cat="adv">
+  <div class="pkg-media">
+    <img src="../images/crop-lake-red-boat.jpg" alt="Painted boats on Phewa Lake" loading="lazy">
+    <span class="ribbon">Daily departure</span>
+    <button class="wish" type="button" aria-label="Save Paragliding in Pokhara"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>
+    <div class="pkg-reveal"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l6-11 4 6 2-3 6 8z"/></svg>Max 1,600 m</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg>Private or group</span><span class="go">View trip <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+  <div class="pkg-body">
+    <div class="pkg-meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 Day</span><span class="grade easy">Easy</span></div>
+    <h3><a href="#">Paragliding in Pokhara</a></h3>
+    <div class="pkg-rate"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span>Sample rating</span></div>
+    <div class="pkg-foot"><div class="price"><small>From</small><strong>US$95</strong></div><a class="btn-sweep sm" href="#">Enquire</a></div>
+  </div>
+</article></div>
+</div></section>
+
+<section class="blk" id="guests"><div class="wrap">
+  <span class="from">Idea 2 &middot; Happy guests and reviews, inspired by Nebuti</span>
+  <div class="head"><div><span class="kick">Happy guests</span><h2 class="h2">Travellers who explored Nepal with us</h2><p class="sub">Counters that tick up as you scroll, a photo wall of real guests on their trips, and a review slider with the Google rating on top.</p></div></div>
+  <div class="stats">
+    <div class="stat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.5 2.4 2 4 2s3-.5 4-2M9 9.5h.01M15 9.5h.01"/></svg></span><div><strong data-to="1200" data-suf="+">1,200+</strong><span>Happy guests (sample)</span></div></div>
+    <div class="stat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><div><strong data-to="35" data-suf="+">35+</strong><span>Trips and tours (sample)</span></div></div>
+    <div class="stat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><div><strong data-to="28">28</strong><span>Countries (sample)</span></div></div>
+    <div class="stat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><div><strong data-to="4.9">4.9</strong><span>Google rating (sample)</span></div></div>
+  </div>
+  <div class="wall"><figure><img src="../images/crop-everest-peaks.jpg" alt="On the trail to Base Camp" loading="lazy"><figcaption>On the trail to Base Camp</figcaption></figure><figure><img src="../images/daniel-castillo-DFC1w-vcnfg-unsplash.jpg" alt="Boudhanath at dusk" loading="lazy"><figcaption>Boudhanath at dusk</figcaption></figure><figure><img src="../images/meera-pankhania-7cENZhgyf7c-unsplash.jpg" alt="Morning on Phewa Lake" loading="lazy"><figcaption>Morning on Phewa Lake</figcaption></figure><figure><img src="../images/crop-trail-stupa.jpg" alt="Prayer flags on the ridge" loading="lazy"><figcaption>Prayer flags on the ridge</figcaption></figure><figure><img src="../images/crop-stupa-eyes.jpg" alt="Swayambhu stupa" loading="lazy"><figcaption>Swayambhu stupa</figcaption></figure><figure><img src="../images/crop-lake-red-boat.jpg" alt="Lakeside in Pokhara" loading="lazy"><figcaption>Lakeside in Pokhara</figcaption></figure><figure><img src="../images/crop-prayer-flags-lane.jpg" alt="Old Kathmandu lanes" loading="lazy"><figcaption>Old Kathmandu lanes</figcaption></figure><figure><img src="../images/crop-lake-hills.jpg" alt="Above the lake" loading="lazy"><figcaption>Above the lake</figcaption></figure></div>
+  <div class="revhead" id="reviews">
+    <div class="gbadge"><span class="g">G</span><div><strong>4.9 <span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span></strong><span>Sample score &middot; [number] Google reviews</span></div></div>
+    <div class="arrows"><button id="prev" type="button" aria-label="Previous reviews"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="next" type="button" aria-label="Next reviews"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Guest reviews"><article class="rev">
+  <div class="rev-top"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span class="g">G</span></div>
+  <svg class="i q" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>
+  <p>A real guest quote goes here: two to four lines about the guide, the route and how the trip was organised. Keep it in the guest's own words.</p>
+  <div class="rev-trip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Everest Base Camp Trek</div>
+  <div class="rev-who"><span class="av">A</span><div><strong>Guest name</strong><span>Country &middot; Month 2026</span></div></div>
+</article><article class="rev">
+  <div class="rev-top"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span class="g">G</span></div>
+  <svg class="i q" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>
+  <p>A real guest quote goes here: two to four lines about the guide, the route and how the trip was organised. Keep it in the guest's own words.</p>
+  <div class="rev-trip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Kathmandu Valley Heritage</div>
+  <div class="rev-who"><span class="av">B</span><div><strong>Guest name</strong><span>Country &middot; Month 2026</span></div></div>
+</article><article class="rev">
+  <div class="rev-top"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span class="g">G</span></div>
+  <svg class="i q" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>
+  <p>A real guest quote goes here: two to four lines about the guide, the route and how the trip was organised. Keep it in the guest's own words.</p>
+  <div class="rev-trip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Annapurna Base Camp Trek</div>
+  <div class="rev-who"><span class="av">C</span><div><strong>Guest name</strong><span>Country &middot; Month 2026</span></div></div>
+</article><article class="rev">
+  <div class="rev-top"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span class="g">G</span></div>
+  <svg class="i q" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>
+  <p>A real guest quote goes here: two to four lines about the guide, the route and how the trip was organised. Keep it in the guest's own words.</p>
+  <div class="rev-trip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Chitwan Jungle Safari</div>
+  <div class="rev-who"><span class="av">D</span><div><strong>Guest name</strong><span>Country &middot; Month 2026</span></div></div>
+</article><article class="rev">
+  <div class="rev-top"><span class="stars"><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg><svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><span class="g">G</span></div>
+  <svg class="i q" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>
+  <p>A real guest quote goes here: two to four lines about the guide, the route and how the trip was organised. Keep it in the guest's own words.</p>
+  <div class="rev-trip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Nepal Highlights Tour</div>
+  <div class="rev-who"><span class="av">E</span><div><strong>Guest name</strong><span>Country &middot; Month 2026</span></div></div>
+</article></div>
+</div></section>
+
+<section class="blk mist" id="hover"><div class="wrap">
+  <span class="from">Idea 3 &middot; Hover animations, in the spirit of DNTT</span>
+  <div class="head"><div><span class="kick">Travel styles</span><h2 class="h2">Find your kind of trip</h2><p class="sub">Hover a tile: the photo zooms slowly, the title lifts and a short line slides in. The same motion runs through the cards, buttons and menu above.</p></div></div>
+  <div class="hset">
+    <a class="tile" href="#packages"><img src="../images/crop-everest-peaks.jpg" alt="Everest peaks" loading="lazy"><span class="count">4 treks</span><div class="t"><strong>Trekking</strong><span class="more">Everest, Annapurna, Langtang <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="tile" href="#packages"><img src="../images/crop-stupa-eyes.jpg" alt="Stupa eyes" loading="lazy"><span class="count">3 tours</span><div class="t"><strong>Cultural Tours</strong><span class="more">Temples, old towns, Lumbini <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="tile" href="#packages"><img src="../images/crop-lake-red-boat.jpg" alt="Boats on Phewa Lake" loading="lazy"><span class="count">2 trips</span><div class="t"><strong>Adventure</strong><span class="more">Paragliding, rafting, flights <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="tile" href="#packages"><img src="../images/crop-lake-hills.jpg" alt="Forested hills" loading="lazy"><span class="count">1 safari</span><div class="t"><strong>Wildlife Safari</strong><span class="more">Chitwan and Bardia <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+  </div>
+  <div class="legend">
+    <div><b>Cards</b>Lift up, photo zooms, trip facts slide up from the bottom, title gets an orange underline.</div>
+    <div><b>Buttons</b>Navy colour sweeps in from the left and the arrow nudges forward.</div>
+    <div><b>Menu and icons</b>Underline grows under menu links, icons tilt, the heart turns red when saved.</div>
+  </div>
+</div></section>
+
+<section class="close" id="close"><div class="wrap">
+  <div><h2>Like this direction?</h2><p>Tell us which of the three ideas to carry into the main draft, and what to change.</p></div>
+  <div class="acts"><a class="btn-sweep" href="https://wa.me/9779803932408" target="_blank" rel="noopener">WhatsApp +977 9803932408 <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn-line" href="../index.html">Main draft</a></div>
+</div></section>
+</main>
+<footer class="f"><div class="wrap"><span>&copy; 2026 Dream Himalaya Holidays Private Limited</span><span>Design concept, not the live website</span></div></footer>
+<script>
+(function(){
+  // tabs filter
+  var tabs=document.querySelectorAll('.tab'), cards=document.querySelectorAll('.pkg');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false')}); t.setAttribute('aria-selected','true');
+    var c=t.dataset.cat; cards.forEach(function(k){k.hidden=!(c==='all'||k.dataset.cat===c)});
+  })});
+  // wishlist toggle
+  document.querySelectorAll('.wish').forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on')})});
+  // review carousel
+  var track=document.getElementById('track');
+  function step(dir){var card=track.querySelector('.rev'); if(!card)return; track.scrollBy({left:dir*(card.offsetWidth+20),behavior:'smooth'})}
+  document.getElementById('prev').addEventListener('click',function(){step(-1)});
+  document.getElementById('next').addEventListener('click',function(){step(1)});
+  track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();step(1)} if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+  // count up: final numbers are in the HTML, animation replays them from zero when in view
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return; io.unobserve(e.target);
+      var el=e.target, end=parseFloat(el.dataset.to), dec=(el.dataset.to.split('.')[1]||'').length, suf=el.dataset.suf||'', t0=null;
+      function f(ts){if(!t0)t0=ts; var p=Math.min((ts-t0)/1400,1), v=end*(1-Math.pow(1-p,3)); el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString())+suf; if(p<1)requestAnimationFrame(f)}
+      requestAnimationFrame(f);
+    })},{threshold:.6});
+    document.querySelectorAll('[data-to]').forEach(function(n){io.observe(n)});
+  }
+})();
+</script>
+</body>
+</html>
